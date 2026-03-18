@@ -1,0 +1,12 @@
+import dotenv from 'dotenv';
+
+dotenv.config({quiet:true});
+
+export const config = {
+  testUser: process.env.TEST_USER!,
+  testPass: process.env.TEST_PASS!,
+  apiUrl: process.env.API_URL || "https://api.realworld.show/api",
+  baseUrl: process.env.BASE_URL || "https://demo.realworld.io",
+  userService: process.env.USERS_SERVICE || "/users",
+  loginService: process.env.USERS_LOGIN_SERVICE || "/users/login"
+};

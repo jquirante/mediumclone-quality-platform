@@ -1,3 +1,3 @@
 # Medium Clone Quality Platform
 
-A project building quality infrastructure (API Automation, UI Automation, Agentic assisted automation) for a Medium Clone Web Application
+A project focused on building quality infrastructure for a Medium-style web application, including API automation, UI automation, and agent-assisted testing workflows.
