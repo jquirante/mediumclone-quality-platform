@@ -8,16 +8,16 @@ test('verify user can login successfully', async ({ request })=> {
 
     let payload = {
             "user":{
-                "email": config.testUser,
+                "email": config.testEmail,
                 "password": config.testPass
             }
         }
 
-    const response = await authSession.login(payload);
+    const response = await authSession.login(config.testEmail, config.testPass);
     const responseBody = await response.json();
     
     expect(response.status()).toBe(200);
-    expect(responseBody.user.email).toBe(config.testUser);
+    expect(responseBody.user.email).toBe(config.testEmail);
     expect(responseBody.user.token).toBeTruthy();
 
 })

@@ -9,11 +9,16 @@ class authClient {
        this.request = request;
     }
 
-    async login(payload:any) {
+    async login(user: any, pass: any) {
         const loginUrl = `${config.apiUrl}${config.loginService}`;
         
         return this.request.post(loginUrl, {
-            data:payload
+            data:{
+                "user":{
+                    "email": user,
+                    "password": pass
+                }
+            }
         });
     }
   
